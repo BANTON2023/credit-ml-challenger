@@ -1,0 +1,13 @@
+group,loans,bad_rate_pct,challenger
+both approve,41348,0.8392,same6
+champion only approves (swap out),1155,1.9913,same6
+challenger only approves (swap in),1152,1.5625,same6
+both decline,6345,3.4988,same6
+both approve,41350,0.844,monotone
+champion only approves (swap out),1153,1.8213,monotone
+challenger only approves (swap in),1151,1.8245,monotone
+both decline,6346,3.451,monotone
+both approve,39701,0.8337,wide
+champion only approves (swap out),2802,1.3919,wide
+challenger only approves (swap in),2799,2.358,wide
+both decline,4698,3.7037,wide

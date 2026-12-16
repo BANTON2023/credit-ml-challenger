@@ -1,0 +1,7 @@
+set,challenger,auc_gain,ci_low,ci_high,share_of_resamples_better
+test,same6,0.0063,0.0029,0.0097,1.0
+test,monotone,0.0036,0.0002,0.0073,0.986
+test,wide,0.0404,0.0337,0.048,1.0
+oot_2019,same6,-0.0,-0.0053,0.0056,0.468
+oot_2019,monotone,-0.0029,-0.0088,0.0027,0.184
+oot_2019,wide,-0.0274,-0.0386,-0.0163,0.0

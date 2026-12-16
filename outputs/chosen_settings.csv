@@ -1,0 +1,4 @@
+model,num_leaves,min_child_samples,trees,holdout_auc
+same6,7,400,222,0.8502
+monotone,31,100,40,0.8499
+wide,7,100,345,0.8882
